@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#13192b"/>
+      <stop offset="100%" stop-color="#2b3f66"/>
+    </linearGradient>
+    <linearGradient id="drink" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d49b6a"/>
+      <stop offset="55%" stop-color="#6b3b1e"/>
+      <stop offset="100%" stop-color="#381d0c"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="280" fill="url(#bg)"/>
+  <circle cx="310" cy="75" r="70" fill="#38bdf8" opacity="0.16"/>
+  <rect x="220" y="34" width="10" height="175" rx="5" transform="rotate(14 220 34)" fill="#f59e0b"/>
+  <path d="M148 76 h104 l-14 148 h-76 z" fill="url(#drink)" stroke="#e2e8f0" stroke-width="5" stroke-linejoin="round"/>
+  <ellipse cx="200" cy="76" rx="52" ry="12" fill="#fff7ed"/>
+  <circle cx="200" cy="64" r="24" fill="#fffbeb"/>
+  <rect x="172" y="110" width="24" height="24" rx="4" transform="rotate(12 184 122)" fill="#fff" opacity="0.3"/>
+  <rect x="206" y="138" width="22" height="22" rx="4" transform="rotate(-15 217 149)" fill="#fff" opacity="0.25"/>
+</svg>
